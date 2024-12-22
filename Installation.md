@@ -1,0 +1,12 @@
+# Installation
+
+## Requirements
+- PHP version: `>= 8.1`
+- [poppler-utils](https://tracker.debian.org/pkg/poppler) for XML extraction
+
+---
+
+## Using composer
+```bash
+composer require mahdiabderraouf/facturx-php
+```
